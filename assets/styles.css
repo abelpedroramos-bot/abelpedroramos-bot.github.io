@@ -247,3 +247,16 @@ details p{margin-top:8px;font-size:15px;color:var(--muted)}
 .footer nav a{text-decoration:none}
 .footer nav a:hover{text-decoration:underline}
 .legalline{border-top:1px solid rgba(255,255,255,.12);padding:16px 0 28px;font-size:13px}
+
+/* Technical books (Technical Gate Press) - added 9 Dec 2026 on branch books-iso-20261209 */
+.books-grid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.book-card{display:grid;grid-template-columns:260px minmax(0,1fr);align-items:stretch}
+.book-cover{background:var(--alt);display:flex;align-items:center;justify-content:center;padding:22px}
+.book-cover img{width:100%;max-width:220px;height:auto;border-radius:4px;box-shadow:0 8px 24px rgba(20,37,74,.22)}
+.book-card .book-sub{font-size:16px;color:var(--ink);font-style:italic;flex:none;margin-top:-4px}
+.book-card .book-author{font-size:14px;font-weight:700;color:var(--ink);flex:none}
+.book-facts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.book-facts li{font-size:13px;color:var(--ink);background:var(--alt);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.book-price{font-size:14px;color:var(--muted)}
+.book-foot .btn{white-space:nowrap}
+@media (max-width:700px){.book-card{grid-template-columns:1fr}.book-cover img{max-width:200px}}
