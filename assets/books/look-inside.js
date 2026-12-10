@@ -14,7 +14,7 @@
   var opener = null;
   var pages = thumbs.map(function (t) {
     var im = t.querySelector('img');
-    return { src: im.getAttribute('src'), alt: im.getAttribute('alt') || '' };
+    return { src: im.getAttribute('data-full') || im.getAttribute('src'), alt: im.getAttribute('alt') || '' };
   });
 
   function show(i) {
