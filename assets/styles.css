@@ -260,3 +260,45 @@ details p{margin-top:8px;font-size:15px;color:var(--muted)}
 .book-price{font-size:14px;color:var(--muted)}
 .book-foot .btn{white-space:nowrap}
 @media (max-width:700px){.book-card{grid-template-columns:1fr}.book-cover img{max-width:200px}}
+
+/* Look inside gallery (ISO 9001 Book 1) - preview, branch books-lookinside-20261210, 10 Dec 2026 */
+.look-inside{grid-column:1/-1;border-top:1px solid var(--line);padding:18px 22px 20px;scroll-margin-top:96px}
+.li-heading{font-size:20px;margin:0 0 12px}
+.li-strip{list-style:none;margin:0;padding:4px 2px 10px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.li-strip>li{flex:0 0 auto;scroll-snap-align:start}
+.li-thumb{display:flex;flex-direction:column;gap:6px;width:100%;max-width:170px;padding:0;border:0;background:none;cursor:pointer;text-align:left;font:inherit;color:var(--ink);text-decoration:none}
+.li-thumb img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:var(--white);box-shadow:0 2px 8px rgba(20,37,74,.12);transition:box-shadow .15s,transform .15s}
+.li-thumb:hover img{box-shadow:0 6px 16px rgba(20,37,74,.22);transform:translateY(-2px)}
+.li-thumb-label{font-size:12.5px;color:var(--muted);line-height:1.3}
+.li-caption{margin:4px 0 0}
+.li-home{margin-top:6px;padding-top:12px;border-top:1px solid var(--line)}
+.li-home-title{margin:0 0 8px;font-weight:700;font-size:15px;flex:none}
+.li-strip-mini{gap:12px;padding-bottom:6px}
+.li-strip-mini{grid-auto-columns:104px;justify-content:start}
+.li-lock{overflow:hidden}
+.li-dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;color:var(--white)}
+.li-dialog::backdrop{background:rgba(10,18,38,.97)}
+.li-dialog[open]{display:flex;flex-direction:column}
+.li-dialog-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;gap:12px}
+.li-counter{font-size:14px;font-weight:700}
+.li-btn{font:inherit;font-weight:700;color:var(--white);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:8px;cursor:pointer;padding:8px 14px}
+.li-btn:hover{background:rgba(255,255,255,.24)}
+.li-stage{flex:1;min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:0 12px 14px}
+.li-nav{font-size:34px;line-height:1;padding:10px 16px;border-radius:999px}
+.li-figure{margin:0;height:100%;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.li-figure img{display:block;max-width:100%;max-height:calc(100vh - 130px);width:auto;height:auto;background:var(--white);border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.li-dialog-caption{font-size:13.5px;text-align:center;max-width:760px;color:#E6EAF2}
+@media (max-width:700px){
+.look-inside .li-strip{grid-auto-columns:124px}
+.li-strip-mini{grid-auto-columns:92px}
+.li-stage{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto;gap:8px}
+.li-figure{grid-column:1/-1;grid-row:1}
+.li-prev{grid-column:1;grid-row:2;justify-self:start}
+.li-next{grid-column:2;grid-row:2;justify-self:end}
+.li-figure img{max-height:calc(100vh - 190px)}
+}
+@media (prefers-reduced-motion:reduce){.li-thumb img{transition:none}}
+/* keep the horizontally scrolling strip from widening the card on small screens */
+.book-card>*{min-width:0}
+.look-inside,.li-home,.li-strip{min-width:0;max-width:100%}
+.li-dialog,.li-dialog *{box-sizing:border-box}
